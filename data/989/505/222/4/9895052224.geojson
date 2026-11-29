@@ -9,6 +9,17 @@
     "geom:bbox":"149.55149,-1.31867,149.55149,-1.31867",
     "geom:latitude":-1.31867,
     "geom:longitude":149.55149,
+    "gn:asciiname":"Magean",
+    "gn:country_code":"PG",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978998,
+    "gn:latitude":-1.31867,
+    "gn:longitude":149.55149,
+    "gn:modification_date":"2018-11-21",
+    "gn:name":"Magean",
+    "gn:timezone":"Pacific/Port_Moresby",
     "iso:country":"PG",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF county 1091702917 (Kavieng), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978998"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +71,7 @@
         }
     ],
     "wof:id":9895052224,
-    "wof:lastmodified":1795735230,
+    "wof:lastmodified":1795933040,
     "wof:name":"Magean",
     "wof:parent_id":1091702917,
     "wof:placetype":"locality",

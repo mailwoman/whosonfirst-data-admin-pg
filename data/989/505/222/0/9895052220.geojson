@@ -9,6 +9,18 @@
     "geom:bbox":"151.49349,-5.5086,151.49349,-5.5086",
     "geom:latitude":-5.5086,
     "geom:longitude":151.49349,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Pomio",
+    "gn:country_code":"PG",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2088201,
+    "gn:latitude":-5.5086,
+    "gn:longitude":151.49349,
+    "gn:modification_date":"2012-01-17",
+    "gn:name":"Pomio",
+    "gn:timezone":"Pacific/Port_Moresby",
     "iso:country":"PG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091704139 (Pomio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2088201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2088201"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052220,
-    "wof:lastmodified":1795735230,
+    "wof:lastmodified":1795933040,
     "wof:name":"Pomio",
     "wof:parent_id":1091704139,
     "wof:placetype":"locality",

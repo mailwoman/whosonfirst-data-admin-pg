@@ -9,6 +9,18 @@
     "geom:bbox":"149.55982,-1.46326,149.55982,-1.46326",
     "geom:latitude":-1.46326,
     "geom:longitude":149.55982,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Bomalau",
+    "gn:country_code":"PG",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11979007,
+    "gn:latitude":-1.46326,
+    "gn:longitude":149.55982,
+    "gn:modification_date":"2018-11-21",
+    "gn:name":"Bomalau",
+    "gn:timezone":"Pacific/Port_Moresby",
     "iso:country":"PG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091702917 (Kavieng), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11979007: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11979007"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895052225,
-    "wof:lastmodified":1795735230,
+    "wof:lastmodified":1795933040,
     "wof:name":"Bomalau",
     "wof:parent_id":1091702917,
     "wof:placetype":"locality",
